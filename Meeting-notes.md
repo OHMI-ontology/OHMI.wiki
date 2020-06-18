@@ -1,6 +1,6 @@
 ### Meeting Notes
 
-[2017 Meeting Notes](https://docs.google.com/document/d/11nz-DOMVbHarVyDR0RY4j31joZg_IW0xjDNkTRUqBK4/edit?usp=sharing)
+[OHMI Meeting Notes since 2017](https://docs.google.com/document/d/11nz-DOMVbHarVyDR0RY4j31joZg_IW0xjDNkTRUqBK4/edit?usp=sharing)
 
 
 ### Related Documents
